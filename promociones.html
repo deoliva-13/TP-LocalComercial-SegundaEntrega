@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lily Bookstore</title>
+  <meta name="description" content="Librería dedicada a mujeres lectoras con los mejores títulos y recomendaciones.">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="Icono.png" type="image/png">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img id="logo" src="Logo de librería Lily.png" alt="Logo de Lily Bookstore">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="promociones.html" class="activo">Promociones</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <div class="bienvenida-con-imagenes">
+        <img src="cisne.png" alt="Cisne" class="img-lateral">
+        <div class="texto-bienvenida">
+          <h2>Promociones</h2>
+          <p>
+            Queremos que todas nuestras clientas puedan acceder a comprar esos libros que tanto les gustan. <br><br>
+            Es por eso que creamos la sección ¡PROMOCIONES! <br>
+            Todos los meses vas a encontrar libros distintos en increíbles promos.
+          </p>
+        </div>
+        <img src="cisne2.png" alt="Cisne" class="img-lateral">
+      </div>
+    </section>
+
+    <section id="promos">
+      <h2>Promociones de Noviembre</h2>
+      <div class="promociones">
+        <article class="promo">
+          <h3>✨¡Llevá 2 libros y obtené 50% en el segundo!✨</h3>
+        </article>
+        <article class="promo">
+          <h3>✨¡3x2 en libros seleccionados!✨</h3>
+        </article>
+        <article class="promo">
+          <h3>✨¡20% de descuento en compras mayores a $30.000!✨</h3>
+        </article>
+      </div>
+    </section>
+
+    <section id="catalogo"> 
+      <h2>Catálogo en promoción</h2>
+      <div class="libros">
+        <article class="libro">
+          <img src="cisnenegro.jpg" alt="Portada Libro 1">
+          <h3>El Cisne Negro</h3>
+          <p>Autor: Nassim Taleb</p>
+          <p>$18.500</p>
+          <label class="cantidad-container">
+          Cantidad: 
+          <input type="number" class="cantidad" min="1" value="1">
+          </label>          
+          <button>Comprar</button>
+        </article>
+
+        <article class="libro">
+          <img src="orgullo_y_prejuicio.jpg" alt="Portada Libro 4">
+          <h3>Orgullo y Prejuicio</h3>
+          <p>Autor: Jane Austen</p>
+          <p>$22.000</p>
+          <label class="cantidad-container">
+          Cantidad: 
+          <input type="number" class="cantidad" min="1" value="1">
+          </label>  
+         <button>Comprar</button>
+        </article>
+
+        <article class="libro">
+          <img src="cienaños.jpg" alt="Portada Libro 5">
+          <h3>Cien Años de Soledad</h3>
+          <p>Autor: Gabriel García Márquez</p>
+          <p>$20.300</p> 
+          <label class="cantidad-container">
+          Cantidad: 
+          <input type="number" class="cantidad" min="1" value="1">
+          </label>  
+         <button>Comprar</button>
+        </article>
+
+        <article class="libro">
+          <img src="pilares.jpg" alt="Portada Libro 7">
+          <h3>Los Pilares de la Tierra</h3>
+          <p>Autor: Ken Follett</p>
+          <p>$15.800</p>   
+          <label class="cantidad-container">
+          Cantidad: 
+          <input type="number" class="cantidad" min="1" value="1">
+          </label>  
+         <button>Comprar</button>
+        </article>
+
+        <article class="libro">
+          <img src="principito.jpg" alt="Portada Libro 8">
+          <h3>El Principito</h3>
+          <p>Autor: Antoine de Saint</p>
+          <p>$30.500</p>   
+          <label class="cantidad-container">
+          Cantidad: 
+          <input type="number" class="cantidad" min="1" value="1">
+          </label>  
+         <button>Comprar</button>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  
+    <section>
+      <p><strong><br>✨ Cada página que abrís es un nuevo viaje, y en Lily Bookstore queremos <br> acompañarte en cada aventura ✨</strong></p>
+      <br>
+    </section>
+
+  <footer>
+    <div class="footer-contenido">
+      <div class="footer-columna navegacion-footer">
+        <h3>Explorar</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo Completo</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="nosotros.html">Sobre Lily</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-columna redes-sociales">
+        <h3>Seguinos</h3>
+        <div class="iconos-redes">
+          <a href="#"><img src="ig.jpeg" alt="Instagram"></a>
+          <a href="#"><img src="facebook.png" alt="Facebook"></a>
+          <a href="#"><img src="tiktok.jpeg" alt="TikTok"></a>
+        </div>
+      </div>
+
+      <div class="footer-columna contacto-rapido">
+        <h3>Contacto</h3>
+        <p>Dirección: Shopping Unicenter, local 13</p>
+        <p>Email: <a href="mailto:lilybookstore.info@gmail.com">lilybookstore.info@gmail.com</a></p>
+        <p>Teléfono: +54 9 11 5555-5555</p>
+      </div>
+    </div>
+    <div class="footer-derechos">
+      <p>&copy; 2025 Lily Bookstore. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="promociones.js"></script>
+</body>
+</html>
